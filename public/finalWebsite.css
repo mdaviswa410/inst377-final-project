@@ -1,0 +1,254 @@
+body {
+    background-color: #f4f7f6;
+    color: #14262b;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.logo {
+    display: inline-flex;
+    align-items: center;
+}
+
+.logo img {
+    height: 36px;
+}
+
+.site-header {
+    background-color: #ffffff;
+    border-bottom: 1px solid #cfdad9;
+}
+
+.nav-bar {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 12px 20px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+
+
+.main-nav {
+    text-align: right;
+}
+
+.main-nav a {
+    display: block;
+    padding: 8px 14px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 700;
+    color: #4d6266;
+}
+
+.main-nav li {
+    display: inline-block;
+    padding: 10px;
+
+}
+
+.main-nav a:hover {
+    color: #14262b;
+}
+
+.main-nav a.active {
+    background: #ffe27a;
+    color: #14262b;
+}
+
+h1 {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.upload-container {
+    border: 3px dashed rgb(30, 104, 81);
+    border-radius: 8px;
+    padding: 20px;
+    margin: 24px auto;
+    max-width: 500px;
+}
+
+.upload-container form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+}
+
+.check-button {
+    border-radius: 8px;
+    background-color: #91bfc9;
+    width: 200px;
+}
+
+.check-button:hover {
+    background-color: #b6d6c4;
+}
+
+.about-container {
+    display: flex;
+    gap: 20px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.box {
+    flex: 1;
+    padding: 20px;
+    margin-left: 10px;
+    margin-right: 10px;
+    border: 2px solid rgb(30, 104, 81);
+    background-color: #8eaab0;
+    border-radius: 10px;
+    
+}
+
+pre {
+    border: 2px solid rgb(30, 104, 81);
+    padding: 20px;
+    border-radius: 10px;
+    display: inline-block;   
+    background-color: #cbd7da;
+}
+
+.info-container{
+    max-width: 1000px;
+    padding: 32px 20px 56px;
+}
+
+.table-wrap {
+    overflow-x: auto;
+    background-color: #b8ccd0;
+    border: 2px solid rgb(30, 104, 81);
+    border-radius: 12px;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+th, td {
+    text-align: left;
+    padding: 11px 14px;
+    border-bottom: 1px solid #cfdad9;
+}
+
+.tag {
+    display: inline-block;
+    font-weight: 700;
+    font-size: 0.88rem;
+    padding: 2px 10px;
+    border-radius: 14px;
+}
+
+.tag-ok   { 
+    background-color: #e2f3e8; 
+    color: #1b7a43;
+    display: inline-block;
+    font-weight: 700;
+    font-size: 0.88rem;
+    padding: 2px 10px;
+    border-radius: 14px;
+
+}
+
+.tag-warn { 
+    background-color: #fdf0d5; 
+    color: #9a6200; 
+    display: inline-block;
+    font-weight: 700;
+    font-size: 0.88rem;
+    padding: 2px 10px;
+    border-radius: 14px;
+}
+.tag-bad  { 
+    background-color: #fbe4e2; 
+    color: #b3261e; 
+    display: inline-block;
+    font-weight: 700;
+    font-size: 0.88rem;
+    padding: 2px 10px;
+    border-radius: 14px;
+}
+
+details {
+    background-color: #ffffff;
+    border: 1px solid #cfdad9;
+    border-radius: 10px;
+    padding: 12px 16px;
+    margin-bottom: 10px;
+    
+}
+
+summary {
+    cursor: pointer;
+    font-weight: 600;
+}
+
+details p {
+    margin: 10px 0 0;
+}
+
+#pastChecks {
+    list-style: none;
+    padding: 0;
+}
+
+#pastChecks li {
+    margin-bottom: 8px;
+}
+
+.past-button {
+    background-color: #ffffff;
+    border: 2px solid #cfdad9;
+    border-radius: 8px;
+    padding: 10px 14px;
+    cursor: pointer;
+    font-size: 1rem;
+    color: #0f5c5c;
+}
+
+.stats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 18px 0px;
+}
+
+.stat {
+    flex: auto;
+    min-width: 140px;
+    border-radius: 10px;
+    padding: 14px 16px;
+}
+
+.stat strong {
+    display: block;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 2rem;
+    line-height: 1;
+}
+
+.stat.ok {
+    background-color: #e2f3e8; 
+    color: #1b7a43;
+}
+
+.stat.warn {
+    background-color: #fdf0d5; 
+    color: #9a6200;
+}
+
+.stat.bad {
+    background-color:  #fbe4e2; 
+    color: #b3261e;
+}
+
+
+.chart-box {
+    max-width: 320px;
+    margin: 16px auto;
+}

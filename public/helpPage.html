@@ -1,0 +1,113 @@
+<html>
+    <head>
+        <title>ContactCheck - Help</title>
+        <link rel="stylesheet" href="finalWebsite.css">
+        <link rel="icon" type="image/svg+xml" href="contactcheck-logo.svg">
+        <script src="final.js" defer></script>
+    </head>
+
+    <body>
+        <header class="site-header">
+            <div class="nav-bar">
+                <a href="homePage.html" class="logo">
+                    <img src="contactcheck-logo.svg" alt="ContactCheck home">
+                </a>
+
+                <nav class="main-nav">
+                    <ul>
+                        <li><a href="homePage.html">Home</a></li>
+                        <li><a href="aboutPage.html">About</a></li>
+                        <li><a href="helpPage.html"class="active">Help</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+
+        <div class="how-to">
+            <h1>How to use ContactCheck</h1>
+            <p>Four steps that takes 5 minutes!</p>
+
+            <ol>
+                <li>
+                    <h4>Prepare your file</h4>
+                    <p>Save your list as a CSV with these column names in the first row:</p>
+                    <pre><code>name,email,phone <br>Maria Lopez,maria.lopez@gmail.com,+12025550101</code></pre>
+                </li>
+
+                <li>
+                    <h4>Upload it</h4>
+                    <p>Choose the file on the Home page or drag it in. Pick the country your contacts live in. Press the "Check Contacts" button.</p>
+                </li>
+
+                <li>
+                    <h4>Wait for the check</h4>
+                    <p>Keep the tab open. A progress bar shows how many contacts are done.</p>
+                </li>
+
+                <li>
+                    <h4>Review and download</h4>
+                    <p>Use the filters to look at problem rows, then download your clean list and follow-up list.</p>
+                </li>
+            </ol>
+        </div>
+
+        <div class="info-container">
+            <h2>What the statuses mean</h2>
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Status</th>
+                            <th>Meaning</th>
+                            <th>What to do</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>                       
+                            <td span class="tag-ok">&#10003; Ready</td>
+                            <td>Looks real and reachable</td>
+                            <td>Keep it</td>
+                        </tr>
+                        <tr>
+                            <td span class="tag-warn">! Check</td>
+                            <td>Might work, but we can't be sure</td>
+                            <td>Double-check, confirm by phone or in person</td>
+                        </tr>
+                        <tr>
+                            <td span class="tag-bad">&#10007; Fix/Remove</td>
+                            <td>Mistyped, fake or unreachable</td>
+                            <td>Correct it,ask the person again, or remove it</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h2>Common Questions</h2>
+
+            <details>
+                <summary>My file won't load</summary>
+                <p>Check that it is a .csv file and that the first row has the columns name, email and phone. Files over 25 rows are checked in batches.</p>
+            </details>
+
+            <details>
+                <summary>Why is a phone number marked invalid?</summary>
+                <p>Include the country code, like +1 for the United States. Numbers without it often fail.</p>
+            </details>
+
+            <details>
+                <summary>What does "shared inbox" mean?</summary>
+                <p>Addresses like info@ or office@ go to several people. They are valid, but a message may not reach the person you want.</p>
+            </details>
+            
+            <details>
+                <summary>The check stopped</summary>
+                <p>The service limits how fast contacts can be checked, and free checks can run out. Wait a minute and try again, or check a smaller list.</p>
+            </details>
+        </div>
+        
+
+        
+
+
+    </body>
+</html>

@@ -1,0 +1,80 @@
+<html>
+    <head>
+        <title>ContactCheck - Home</title>
+        <link rel="stylesheet" href="finalWebsite.css">
+        <link rel="icon" type="image/svg+xml" href="contactcheck-logo.svg">
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+        <script src="final.js" defer></script>
+    </head>
+
+    <body>
+        <header class="site-header">
+            <div class="nav-bar">
+                <a href="homePage.html" class="logo">
+                    <img src="contactcheck-logo.svg" alt="ContactCheck home">
+                </a>
+
+                <nav class="main-nav">
+                    <ul>
+                        <li><a href="homePage.html" class="active">Home</a></li>
+                        <li><a href="aboutPage.html">About</a></li>
+                        <li><a href="helpPage.html">Help</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+        <div class="main-container">
+            <h1>Find out which volunteer and donor will actually get your message</h1>
+
+            <h4 class="lead">Upload your sign-up list. ContactCheck tests every email address and phone number to tell you which to keep, double-check, and which to fix.</h4>
+
+            <div class="upload-container">
+                <form id="uploadForm">
+                    <label for="csvUpload">Upload CSV File</label>
+                    <input type="file" name="csvUpload" id="csvUpload" accept=".csv, text/csv" required>
+
+                    <label for="country-select">Country of your contacts</label>
+                    <select id="country-select" required>
+                        <option value="US">United States</option>
+                        <option value="CA">Canada</option>
+                        <option value="GB">United Kingdom</option>
+                    </select>
+
+                    <button type="submit" class="check-button">Check Contacts</button>
+                </form>
+                <p id="progressText"></p>
+            </div>
+
+            <h2>Results for <span id="fileName">your file</span></h2>
+
+            <div class="stats">
+                <div class="stat ok"><strong id="readyCount">0</strong> Ready to use</div>
+                <div class="stat warn"><strong id="checkCount">0</strong> Double-check</div>
+                <div class="stat bad"><strong id="fixCount">0</strong> Fix or remove</div>
+            </div>
+
+            <div class="chart-box">
+                <canvas id="summaryChart"></canvas>
+            </div>
+
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Name</th>
+                            <th>Contact</th>
+                            <th>Status</th>
+                            <th>What we found</th>
+                        </tr>
+                    </thead>
+                    <tbody id="resultsBody"></tbody>
+                </table>
+            </div>
+            <h2>Past Checks</h2>
+            <ul id="pastChecks"></ul>
+        </div>
+
+
+    </body>
+</html>

@@ -1,29 +1,30 @@
 {
-  "name": "inst377-week13-sampleapp-fa26",
+  "name": "inst377-final-project",
   "version": "1.0.0",
-  "description": "Week 13 Sample app for Vercel Deployment",
-  "homepage": "https://github.com/anmoldash98/inst377-week13-sampleapp-fa26#readme",
+  "description": "ContactCheck: a web app that verifies the emails and phone numbers in a CSV using the ApexVerify API and saves each check to Supabase.",
+  "homepage": "https://github.com/mdaviswa410/inst377-final-project/blob/main/README.md",
   "bugs": {
-    "url": "https://github.com/anmoldash98/inst377-week13-sampleapp-fa26/issues"
+    "url": "https://github.com/mdaviswa410/inst377-final-project/issues"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/anmoldash98/inst377-week13-sampleapp-fa26.git"
+    "url": "git+https://github.com/mdaviswa410/inst377-final-project.git"
   },
   "license": "ISC",
-  "author": "Anmol Dash",
+  "author": "McKenzie Davis-Watkins",
   "type": "commonjs",
   "main": "index.js",
+  "engines": {"node": "22.x"},
   "scripts": {
-    "start": "nodemon -e '*'",
+    "start": "node index.js",
+    "dev": "nodemon index.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.119.2",
     "body-parser": "^2.4.0",
     "dotenv": "^18.0.10",
-    "express": "^5.3.0",
-    "nodemon": "^3.1.14",
-    "usa-state-validator": "^1.0.6"
-  }
+    "express": "^5.3.0"
+  },
+  "devDependencies": {"nodemon": "^3.1.14"}
 }
