@@ -31,7 +31,8 @@ To install ContactCheck, you will first need:
 1. Clone the repository by either the http or ssh.
 2. After cloning, run `cd inst377-final-project` and `npm install`.
 3. In Supabase, open the SQL editor and run the following query to create the batches and contact table. Allow the server's key to use them:
-   `create table batches (
+```
+   create table batches (
      id biting generated always as identity primary key,
      filename text,
      country text,
@@ -56,11 +57,14 @@ To install ContactCheck, you will first need:
   alter table batches enable row level security;
   alter table contacts enable row level security;
   create policy "public access batches" on batches for all using (true) with check (true);
-  create policy "public access contacts" on contacts for all using (true) with check (true);`
+  create policy "public access contacts" on contacts for all using (true) with check (true);
+```
 4. Create a file names `.env` in the project main folder with these lines. Use the project URL and the public key from Supabase's API settings. Don't add quotes or spaces:
-      `APEXVERIFY_API_KEY=your-apexverify-key
+      ```
+       APEXVERIFY_API_KEY=your-apexverify-key
        SUPABASE_URL=https://your-project-id.supabase.co
-       SUPABASE_KEY=your-supabase-anon-key`
+       SUPABASE_KEY=your-supabase-anon-key
+      ```
 
 ## How to run the application on a server
 To run the application locally:
