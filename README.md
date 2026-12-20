@@ -8,6 +8,9 @@ Users upload a CSV file that includes the names, emails, and phone numbers colle
 ## Documentation
 The Developer Manual is located in the second half of this README (see the Developer Manual section below), and is saved in `docs/developer-manual.md`.
 
+## Live Site (Vercel)
+The application is live here: https://inst377-final-project-sigma.vercel.app/homePage.html 
+
 
 ## Developer Manual
 This manual is intended to be used by developers who are taking over ContactCheck and need to understand how this system us built. It assumes the individual knows and understands JavaScript, Node.js, HTML, CSS, JSON, and general web application concepts. 
