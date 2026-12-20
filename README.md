@@ -68,7 +68,7 @@ To install ContactCheck, you will first need:
 
 ## How to run the application on a server
 To run the application locally:
-`nom run dev` then `npm start`(plain server).
+`npm run dev` then `npm start`(plain server).
 After `npm start` is working, open http://localhost:3001. Another program may already use port 3000 on your machine, which is why this project uses 3001. The port is set at the top of `index.js`
 
 **On Vercel**
